@@ -1,0 +1,104 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: #0d1117;
+  color: #eee;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input {
+  display: block;
+  margin: 0 auto 20px auto;
+  padding: 10px;
+  width: 300px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+}
+
+#leaderboard {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.player-row {
+  display: flex;
+  align-items: center;
+  background: #1b1f27;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  border-radius: 12px;
+  transition: transform 0.2s;
+}
+
+.player-row:hover {
+  transform: scale(1.02);
+  background: #1f2633;
+}
+
+.rank {
+  width: 50px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+  color: #fff;
+  background: linear-gradient(45deg, #ffd700, #ffb800);
+  border-radius: 12px;
+  margin-right: 15px;
+  padding: 5px 0;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 15px;
+  border: 2px solid #2196f3;
+}
+
+.info {
+  flex: 1;
+}
+
+.username {
+  font-weight: bold;
+  font-size: 18px;
+  color: #00bfff;
+}
+
+.region {
+  background: #2196f3;
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: 12px;
+  margin-left: 8px;
+}
+
+.tiers {
+  display: flex;
+  gap: 5px;
+  margin-left: auto;
+}
+
+.tier {
+  padding: 5px 8px;
+  border-radius: 50%;
+  font-size: 12px;
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Example tier colors */
+.tier-LT1 { background: #4caf50; }
+.tier-LT2 { background: #2196f3; }
+.tier-LT3 { background: #ff9800; }
+.tier-HT1 { background: #9c27b0; }
+.tier-HT2 { background: #f44336; }
+.tier-HT3 { background: #ff5722; }
+.tier-HT4 { background: #3f51b5; }
+/* Add more colors as needed */
